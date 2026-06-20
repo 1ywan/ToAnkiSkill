@@ -1,0 +1,11 @@
+{
+  "defaultDeck": "Default",
+  "requireExample": false,
+  "dictionaryApis": [
+    {
+      "name": "FreeDictionary",
+      "url": "https://api.dictionaryapi.dev/api/v2/entries/en/{word}",
+      "note": "Free, no API key required. Returns English word definitions, phonetics, and audio."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "modelName": "Vocabulary",
+  "inOrderFields": ["Vocabulary", "Pronunciation", "Meaning", "Example"],
+  "css": ".card {\n  font-family: arial;\n  font-size: 20px;\n  text-align: center;\n  color: black;\n  background-color: white;\n}\n",
+  "isCloze": false,
+  "cardTemplates": [
+    {
+      "Name": "Recognition",
+      "Front": "{{Vocabulary}}\n<div style='font-family: \"Arial\"; font-size: 20px;'>{{Pronunciation}}</div>\n",
+      "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Meaning}}\n\n{{#Example}}<br><i>📝 {{Example}}</i>{{/Example}}"
+    },
+    {
+      "Name": "Production",
+      "Front": "{{Meaning}}",
+      "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Vocabulary}}\n\n{{#Example}}<br><i>📝 {{Example}}</i>{{/Example}}"
+    }
+  ]
+}

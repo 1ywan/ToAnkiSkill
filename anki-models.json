@@ -1,0 +1,51 @@
+{
+  "Basic": {
+    "id": 1635349078275,
+    "fields": ["Front", "Back"],
+    "templates": {
+      "Card 1": {
+        "Front": "{{Front}}",
+        "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}"
+      }
+    }
+  },
+  "Basic (and reversed card)": {
+    "id": 1635349078276,
+    "fields": ["Front", "Back"],
+    "note": "Also has a reversed card"
+  },
+  "Cloze": {
+    "id": 1635349078279,
+    "fields": ["Text", "Back Extra"],
+    "templates": {
+      "Cloze": {
+        "Front": "{{cloze:Text}}",
+        "Back": "{{cloze:Text}}<br>\n{{Back Extra}}"
+      }
+    }
+  },
+  "Vocabulary": {
+    "id": 1689154049693,
+    "fields": ["Vocabulary", "Pronunciation", "Meaning", "Example"],
+    "templates": {
+      "Card 1": {
+        "Front": "{{Vocabulary}}\n<div style='font-family: \"Arial\"; font-size: 20px;'>{{Pronunciation}}</div>",
+        "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Meaning}}\n\n{{#Example}}<br><i>📝 {{Example}}</i>{{/Example}}"
+      },
+      "Card 2": {
+        "Front": "{{Meaning}}",
+        "Back": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Vocabulary}}\n\n{{#Example}}<br><i>📝 {{Example}}</i>{{/Example}}"
+      }
+    }
+  },
+  "FullVocabulary": {
+    "id": 1739881102708,
+    "fields": ["Vocabulary", "Pronunciation", "Meaning", "ExtraInfo", "From", "Sentence", "Audio"],
+    "templates": {
+      "Card 1": {
+        "Front": "{{Vocabulary}} {{Audio}}\n<div style='font-family: \"Arial\"; font-size: 20px;'>{{Pronunciation}}</div>",
+        "Back": "{{FrontSide}}\n\n<hr id=answer>\n{{ExtraInfo}}\n{{Meaning}}\n<br>\n{{Sentence}}"
+      }
+    }
+  }
+}
